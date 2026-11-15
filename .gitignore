@@ -1,0 +1,13 @@
+.env
+pwd.dat
+*.pdf
+.venv/
+__pycache__/
+*.py[cod]
+data/input/secrets/
+data/input/pdf/
+data/staging/
+data/curated/
+output/*.csv
+output/*.json
+output/*.html
